@@ -37,27 +37,68 @@ function showToast(message) {
   toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
 }
 
+const mascotMessages = {
+  bn: ["সদাইয়ে স্বাগতম! 🧺", "কেনাকাটার জন্য ধন্যবাদ! 🛒", "একটি নতুন পণ্য যোগ হলো! 🎉"],
+  en: ["Welcome to Shodai! 🧺", "Thanks for shopping! 🛒", "New item added! 🎉"]
+};
+let messageIndex = 0;
+
+function updateCart() {
+  document.getElementById("cartCount").textContent = cartCount;
+  document.getElementById("mascotCartCount").textContent = cartCount;
+  const floating = document.getElementById("floatingMascot");
+  floating.classList.remove("float-active");
+  void floating.offsetWidth;
+  floating.classList.add("float-active");
+}
+
 document.querySelectorAll(".add-button").forEach(button => {
   button.addEventListener("click", () => {
     cartCount += 1;
-    document.getElementById("cartCount").textContent = cartCount;
+    updateCart();
     const productName = currentLanguage === "bn" ? button.dataset.product : button.dataset.productEn;
+    const message = mascotMessages[currentLanguage][messageIndex % mascotMessages[currentLanguage].length];
+    messageIndex++;
+    const bubble = document.querySelector(".mascot-bubble-small");
+    if (bubble) {
+      bubble.textContent = message;
+      bubble.style.display = "block";
+      setTimeout(() => { bubble.textContent = "সদাইয়ে স্বাগতম! 🧺"; }, 2600);
+    }
     showToast(currentLanguage === "bn"
       ? `${productName} সম্পর্কে জানতে যোগাযোগ করুন।`
       : `Contact us to order ${productName}.`);
-    // Demo only: connect this button to a real cart/checkout backend later.
   });
 });
 
-document.querySelectorAll(".filter-chip").forEach(button => {
-  button.addEventListener("click", () => {
-    document.querySelectorAll(".filter-chip").forEach(chip => chip.classList.remove("active"));
-    button.classList.add("active");
-    const filter = button.dataset.filter;
-    document.querySelectorAll(".product-card").forEach(card => {
-      card.style.display = filter === "all" || card.dataset.category === filter ? "" : "none";
-    });
+function applyFilter(filter) {
+  document.querySelectorAll(".category-card").forEach(card => {
+    card.classList.toggle("active", card.dataset.filter === filter);
   });
+  document.querySelectorAll(".product-card").forEach(card => {
+    card.style.display = filter === "all" || card.dataset.category === filter ? "" : "none";
+  });
+  const coming = document.querySelector(".coming-card");
+  if (coming) coming.style.display = filter === "all" ? "" : "none";
+}
+
+document.querySelectorAll(".category-card").forEach(card => {
+  card.addEventListener("click", () => {
+    const filter = card.dataset.filter;
+    applyFilter(filter);
+    document.getElementById("products")?.scrollIntoView({ behavior: "smooth" });
+  });
+  card.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      card.click();
+    }
+  });
+});
+
+// Legacy filter chips (if any remain)
+document.querySelectorAll(".filter-chip").forEach(button => {
+  button.addEventListener("click", () => applyFilter(button.dataset.filter));
 });
 
 // Smoothly highlight the current navigation section.

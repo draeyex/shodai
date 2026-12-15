@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#173f32">
+  <meta name="theme-color" content="#0f330f">
   <meta name="description" content="সদাই — প্রতিদিনের ভালো পণ্য, আপনার ঘরে। মধু, লিচু ও বাছাই করা দেশি পণ্য কিনুন সহজেই।">
   <title>সদাই — প্রতিদিনের ভালো পণ্য</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -17,11 +17,38 @@
     <p>সারা বাংলাদেশে ডেলিভারি <span>•</span> সহজ ও নিরাপদ কেনাকাটা</p>
   </div>
 
+  <nav class="category-nav">
+    <div class="container category-nav-inner">
+      <a href="#home" class="active">সদাই হোম</a>
+      <a href="#products">পণ্যসমূহ</a>
+      <a href="#story">আমাদের কথা</a>
+      <a href="#contact">যোগাযোগ</a>
+    </div>
+  </nav>
+
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#" aria-label="সদাই হোম">
-        <span class="brand-name">সদাই</span>
-        <span class="brand-dot"></span>
+        <span class="brand-mascot">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="সদাই মascot">
+            <circle cx="22" cy="88" r="8" fill="#1a521a"/>
+            <circle cx="78" cy="88" r="8" fill="#1a521a"/>
+            <rect x="18" y="40" width="64" height="46" rx="12" fill="#d4a373" stroke="#1a521a" stroke-width="3"/>
+            <path d="M20 40 L50 26 L80 40" fill="none" stroke="#1a521a" stroke-width="3"/>
+            <circle cx="42" cy="60" r="4" fill="#1a521a"/>
+            <circle cx="58" cy="60" r="4" fill="#1a521a"/>
+            <path d="M42 70 Q50 78 58 70" fill="none" stroke="#1a521a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M28 60 L16 70" stroke="#d4a373" stroke-width="4" stroke-linecap="round"/>
+            <path d="M72 60 L84 70" stroke="#d4a373" stroke-width="4" stroke-linecap="round"/>
+            <rect x="24" y="74" width="52" height="10" rx="4" fill="#f5f0e6" stroke="#1a521a" stroke-width="2"/>
+            <circle cx="48" cy="82" r="3" fill="#1a521a"/>
+            <circle cx="52" cy="82" r="3" fill="#1a521a"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">সদাই</span>
+          <span class="brand-tag">দৈনন্দিন পণ্য</span>
+        </span>
       </a>
 
       <button class="menu-toggle" aria-label="মেনু খুলুন" aria-expanded="false">
@@ -99,10 +126,28 @@
           <p data-bn="শুরুটা করছি কিছু পছন্দের পণ্য দিয়ে। সামনে আরও নতুন পণ্য যোগ হবে।" data-en="We are starting with a few favourites. More good finds are on the way.">শুরুটা করছি কিছু পছন্দের পণ্য দিয়ে। সামনে আরও নতুন পণ্য যোগ হবে।</p>
         </div>
 
-        <div class="category-row">
-          <button class="filter-chip active" data-filter="all" data-bn="সব পণ্য" data-en="All products">সব পণ্য</button>
-          <button class="filter-chip" data-filter="honey" data-bn="মধু" data-en="Honey">মধু</button>
-          <button class="filter-chip" data-filter="fruit" data-bn="ফল" data-en="Fruits">ফল</button>
+        <div class="category-grid">
+          <div class="category-card" style="background: var(--green-dark);" data-filter="all" role="button" tabindex="0">
+            <div class="category-card-content">
+              <div class="category-card-tag">সব পণ্য</div>
+              <h3>সব পণ্য</h3>
+              <p>সব ধরনের পণ্য এক জায়গায়</p>
+            </div>
+          </div>
+          <div class="category-card" style="background: var(--green);" data-filter="honey" role="button" tabindex="0">
+            <div class="category-card-content">
+              <div class="category-card-tag">মধু</div>
+              <h3>মধু</h3>
+              <p>প্রাকৃতিক ও বিশুদ্ধ মধু</p>
+            </div>
+          </div>
+          <div class="category-card" style="background: var(--gold-deep);" data-filter="fruit" role="button" tabindex="0">
+            <div class="category-card-content">
+              <div class="category-card-tag">ফল</div>
+              <h3>ফল</h3>
+              <p>সিজনাল ও তাজা ফল</p>
+            </div>
+          </div>
         </div>
 
         <div class="product-grid">
@@ -185,6 +230,17 @@
   </footer>
 
   <a class="floating-contact" href="#contact" aria-label="যোগাযোগ করুন">↗</a>
+  <div class="floating-mascot" id="floatingMascot">
+    <div class="mascot-bubble-small">সদাইয়ে স্বাগতম! 🧺</div>
+    <svg viewBox="0 0 100 100" class="mascot-svg-small" role="img" aria-label="সদাই মascot" style="width:80px;height:80px;">
+      <rect class="m-body" x="16" y="24" width="68" height="68" rx="18" fill="#e8a33d" stroke="#1a521a" stroke-width="4"/>
+      <circle class="m-eyes" cx="42" cy="48" r="6" fill="#1a521a"/>
+      <circle class="m-eyes" cx="62" cy="48" r="6" fill="#1a521a"/>
+      <path class="m-smile" d="M32 70 Q50 82 68 70" fill="none" stroke="#1a521a" stroke-width="4" stroke-linecap="round"/>
+      <circle class="m-cart" cx="88" cy="86" r="14" fill="#ff7a1a"/>
+      <text class="m-count" x="88" y="92" text-anchor="middle" font-size="16" fill="white" font-weight="700" id="mascotCartCount">0</text>
+    </svg>
+  </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
