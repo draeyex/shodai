@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f32">
+  <meta name="description" content="সদাই — প্রতিদিনের ভালো পণ্য, আপনার ঘরে। মধু, লিচু ও বাছাই করা দেশি পণ্য কিনুন সহজেই।">
+  <title>সদাই — প্রতিদিনের ভালো পণ্য</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <p>সারা বাংলাদেশে ডেলিভারি <span>•</span> সহজ ও নিরাপদ কেনাকাটা</p>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="সদাই হোম">
+        <span class="brand-name">সদাই</span>
+        <span class="brand-dot"></span>
+      </a>
+
+      <button class="menu-toggle" aria-label="মেনু খুলুন" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="প্রধান মেনু">
+        <a class="active" href="#home" data-bn="হোম" data-en="Home">হোম</a>
+        <a href="#products" data-bn="পণ্যসমূহ" data-en="Shop">পণ্যসমূহ</a>
+        <a href="#story" data-bn="আমাদের কথা" data-en="Our Story">আমাদের কথা</a>
+        <a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language-btn" id="languageToggle" type="button">EN</button>
+        <a class="cart-link" href="#products" aria-label="কার্ট">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span data-bn="ব্যাগ" data-en="Bag">ব্যাগ</span>
+          <b id="cartCount">0</b>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i><span data-bn="বাছাই করা দেশি পণ্য" data-en="Thoughtfully selected essentials">বাছাই করা দেশি পণ্য</span></span>
+          <h1 data-bn="ভালো জিনিসের<br>ঠিকানা <em>সদাই।</em>" data-en="Good things,<br>delivered <em>daily.</em>">ভালো জিনিসের<br>ঠিকানা <em>সদাই।</em></h1>
+          <p class="hero-description" data-bn="প্রতিদিনের প্রয়োজন আর পছন্দের দেশি পণ্য—সহজে অর্ডার করুন, পৌঁছে যাবে আপনার ঠিকানায়।" data-en="Everyday essentials and carefully selected local products, ordered simply and delivered to your door.">প্রতিদিনের প্রয়োজন আর পছন্দের দেশি পণ্য—সহজে অর্ডার করুন, পৌঁছে যাবে আপনার ঠিকানায়।</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#products"><span data-bn="পণ্য দেখুন" data-en="Explore products">পণ্য দেখুন</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#story"><span data-bn="সদাই সম্পর্কে" data-en="Discover Shodai">সদাই সম্পর্কে</span><span>→</span></a>
+          </div>
+          <div class="hero-note">
+            <div class="note-icon">✳</div>
+            <p data-bn="যত্ন করে বাছাই, যত্ন করে পৌঁছে দেওয়া।" data-en="Chosen with care. Delivered with care.">যত্ন করে বাছাই, যত্ন করে পৌঁছে দেওয়া।</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-main">
+            <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=1200&q=85" alt="কাঁচের বয়ামে প্রাকৃতিক মধু">
+          </div>
+          <div class="hero-image-small">
+            <img src="https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?auto=format&fit=crop&w=700&q=85" alt="তাজা লিচু">
+          </div>
+          <div class="image-label"><span>01 / 02</span><b data-bn="প্রকৃতির কাছাকাছি" data-en="Closer to nature">প্রকৃতির কাছাকাছি</b></div>
+          <div class="hero-stamp">SHODAI<br><small>GOOD DAILY</small></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>01 — EVERYDAY GOODS</span>
+        <span class="scroll-hint"><i></i><span data-bn="নিচে দেখুন" data-en="Scroll to explore">নিচে দেখুন</span></span>
+        <span>MADE FOR BANGLADESH</span>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><span class="trust-icon">✳</span><p data-bn="বাছাই করা পণ্য" data-en="Selected products">বাছাই করা পণ্য</p></div>
+        <div><span class="trust-icon">⌂</span><p data-bn="ঘরে পৌঁছে দেওয়া" data-en="Home delivery">ঘরে পৌঁছে দেওয়া</p></div>
+        <div><span class="trust-icon">♡</span><p data-bn="সহজ অর্ডার" data-en="Easy ordering">সহজ অর্ডার</p></div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow"><i></i><span data-bn="আমাদের সংগ্রহ" data-en="THE COLLECTION">আমাদের সংগ্রহ</span></span>
+            <h2 data-bn="পছন্দের পণ্য,<br><em>এক জায়গায়।</em>" data-en="Good finds,<br><em>all in one place.</em>">পছন্দের পণ্য,<br><em>এক জায়গায়।</em></h2>
+          </div>
+          <p data-bn="শুরুটা করছি কিছু পছন্দের পণ্য দিয়ে। সামনে আরও নতুন পণ্য যোগ হবে।" data-en="We are starting with a few favourites. More good finds are on the way.">শুরুটা করছি কিছু পছন্দের পণ্য দিয়ে। সামনে আরও নতুন পণ্য যোগ হবে।</p>
+        </div>
+
+        <div class="category-row">
+          <button class="filter-chip active" data-filter="all" data-bn="সব পণ্য" data-en="All products">সব পণ্য</button>
+          <button class="filter-chip" data-filter="honey" data-bn="মধু" data-en="Honey">মধু</button>
+          <button class="filter-chip" data-filter="fruit" data-bn="ফল" data-en="Fruits">ফল</button>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="honey">
+            <a class="product-image honey-image" href="#contact">
+              <span class="product-tag" data-bn="জনপ্রিয়" data-en="Popular">জনপ্রিয়</span>
+              <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?auto=format&fit=crop&w=900&q=85" alt="প্রাকৃতিক মধু">
+              <span class="quick-view" data-bn="বিস্তারিত জানতে যোগাযোগ করুন" data-en="Ask us for details">বিস্তারিত জানতে যোগাযোগ করুন</span>
+            </a>
+            <div class="product-info">
+              <div><span class="product-category" data-bn="প্রাকৃতিক সংগ্রহ" data-en="NATURAL SELECTION">প্রাকৃতিক সংগ্রহ</span><h3 data-bn="প্রাকৃতিক মধু" data-en="Natural Honey">প্রাকৃতিক মধু</h3></div>
+              <span class="product-arrow">↗</span>
+            </div>
+            <p class="product-note" data-bn="ওজন ও দাম জানতে যোগাযোগ করুন" data-en="Contact us for size and price">ওজন ও দাম জানতে যোগাযোগ করুন</p>
+            <button class="add-button" data-product="প্রাকৃতিক মধু" data-product-en="Natural Honey"><span data-bn="আগ্রহী" data-en="I'm interested">আগ্রহী</span><span>＋</span></button>
+          </article>
+
+          <article class="product-card" data-category="fruit">
+            <a class="product-image lychee-image" href="#contact">
+              <span class="product-tag muted-tag" data-bn="মৌসুমি" data-en="Seasonal">মৌসুমি</span>
+              <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=900&q=85" alt="তাজা লিচু">
+              <span class="quick-view" data-bn="বিস্তারিত জানতে যোগাযোগ করুন" data-en="Ask us for details">বিস্তারিত জানতে যোগাযোগ করুন</span>
+            </a>
+            <div class="product-info">
+              <div><span class="product-category" data-bn="মৌসুমি ফল" data-en="SEASONAL FRUIT">মৌসুমি ফল</span><h3 data-bn="তাজা লিচু" data-en="Fresh Lychee">তাজা লিচু</h3></div>
+              <span class="product-arrow">↗</span>
+            </div>
+            <p class="product-note" data-bn="মৌসুম ও প্রাপ্যতা জানতে যোগাযোগ করুন" data-en="Contact us for seasonal availability">মৌসুম ও প্রাপ্যতা জানতে যোগাযোগ করুন</p>
+            <button class="add-button" data-product="তাজা লিচু" data-product-en="Fresh Lychee"><span data-bn="আগ্রহী" data-en="I'm interested">আগ্রহী</span><span>＋</span></button>
+          </article>
+
+          <article class="coming-card">
+            <div class="coming-mark">✳</div>
+            <span class="product-category">COMING SOON</span>
+            <h3 data-bn="আরও ভালো<br>কিছু আসছে।" data-en="More good things<br>are coming.">আরও ভালো<br>কিছু আসছে।</h3>
+            <p data-bn="নতুন পণ্য যোগ হলে এখানেই দেখতে পাবেন।" data-en="New products will appear here as we grow.">নতুন পণ্য যোগ হলে এখানেই দেখতে পাবেন।</p>
+            <span class="coming-number">03 — ∞</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?auto=format&fit=crop&w=1100&q=85" alt="প্রাকৃতিক উপাদান ও খাবার">
+          <span class="story-caption">A LITTLE MORE THOUGHT IN EVERY CHOICE.</span>
+        </div>
+        <div class="story-copy">
+          <span class="eyebrow light-eyebrow"><i></i><span data-bn="আমাদের ভাবনা" data-en="THE SHODAI WAY">আমাদের ভাবনা</span></span>
+          <h2 data-bn="বাজার হোক<br><em>আরও সহজ।</em>" data-en="Shopping,<br><em>made simpler.</em>">বাজার হোক<br><em>আরও সহজ।</em></h2>
+          <p data-bn="সদাইয়ের ভাবনা সহজ—পছন্দের প্রয়োজনীয় পণ্য এক জায়গায়, অর্ডার করা সহজ, আর পৌঁছে দেওয়া নির্ভরযোগ্য। আমরা ধীরে ধীরে আমাদের সংগ্রহে আরও পণ্য যোগ করব।" data-en="Shodai has a simple idea: bring useful, thoughtfully selected products together, make ordering easy, and delivery dependable. We will keep growing our collection over time.">সদাইয়ের ভাবনা সহজ—পছন্দের প্রয়োজনীয় পণ্য এক জায়গায়, অর্ডার করা সহজ, আর পৌঁছে দেওয়া নির্ভরযোগ্য। আমরা ধীরে ধীরে আমাদের সংগ্রহে আরও পণ্য যোগ করব।</p>
+          <a class="button button-light" href="#contact"><span data-bn="আমাদের সঙ্গে কথা বলুন" data-en="Talk to us">আমাদের সঙ্গে কথা বলুন</span><span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery-section">
+      <div class="container delivery-inner">
+        <div class="delivery-icon">⌖</div>
+        <div><span class="eyebrow"><i></i><span data-bn="বাংলাদেশজুড়ে" data-en="ACROSS BANGLADESH">বাংলাদেশজুড়ে</span></span><h2 data-bn="আপনার ঠিকানায়<br>সদাই পৌঁছে যাবে।" data-en="Shodai, on its way<br>to your doorstep.">আপনার ঠিকানায়<br>সদাই পৌঁছে যাবে।</h2></div>
+        <p data-bn="দেশের বিভিন্ন প্রান্তে পণ্য পৌঁছে দেওয়ার ব্যবস্থা করা হবে। ডেলিভারি এলাকা ও চার্জ অর্ডারের সময় নিশ্চিত করা হবে।" data-en="We plan to deliver across Bangladesh. Delivery availability and charges will be confirmed when you order.">দেশের বিভিন্ন প্রান্তে পণ্য পৌঁছে দেওয়ার ব্যবস্থা করা হবে। ডেলিভারি এলাকা ও চার্জ অর্ডারের সময় নিশ্চিত করা হবে।</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><span class="eyebrow"><i></i><span data-bn="যোগাযোগ" data-en="GET IN TOUCH">যোগাযোগ</span></span><h2 data-bn="কিছু জানতে চান?<br><em>আমরা আছি।</em>" data-en="Have a question?<br><em>We're here.</em>">কিছু জানতে চান?<br><em>আমরা আছি।</em></h2></div>
+        <div class="contact-action"><p data-bn="পণ্য, দাম বা অর্ডার সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ করুন।" data-en="Get in touch for product details, pricing or orders.">পণ্য, দাম বা অর্ডার সম্পর্কে জানতে আমাদের সঙ্গে যোগাযোগ করুন।</p><a class="button button-dark" href="mailto:hello@shodai.example"><span data-bn="ইমেইল করুন" data-en="Email us">ইমেইল করুন</span><span>↗</span></a><small data-bn="এখানে নিজের ইমেইল ও ফোন নম্বর বসিয়ে নিন।" data-en="Replace this with your real email and phone number.">এখানে নিজের ইমেইল ও ফোন নম্বর বসিয়ে নিন।</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div><a class="brand footer-brand" href="#"><span class="brand-name">সদাই</span><span class="brand-dot"></span></a><p data-bn="প্রতিদিনের ভালো পণ্য, আপনার ঘরে।" data-en="Everyday goodness, delivered.">প্রতিদিনের ভালো পণ্য, আপনার ঘরে।</p></div>
+      <div class="footer-links"><a href="#home" data-bn="হোম" data-en="Home">হোম</a><a href="#products" data-bn="পণ্যসমূহ" data-en="Shop">পণ্যসমূহ</a><a href="#story" data-bn="আমাদের কথা" data-en="Our Story">আমাদের কথা</a><a href="#contact" data-bn="যোগাযোগ" data-en="Contact">যোগাযোগ</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> SHODAI. ALL RIGHTS RESERVED.</span><span>MADE WITH CARE IN BANGLADESH</span></div>
+  </footer>
+
+  <a class="floating-contact" href="#contact" aria-label="যোগাযোগ করুন">↗</a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
